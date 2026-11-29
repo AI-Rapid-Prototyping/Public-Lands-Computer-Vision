@@ -1,23 +1,27 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-11-29T17:45:15.450917+00:00
-total_vehicles_detected: 3
+timestamp_utc: 2026-11-29T17:46:12.808516+00:00
+total_vehicles_detected: 7
 daily_vehicle_count: 34
 hourly_vehicle_count: 8
 vehicles_in_lane_1: 0
-vehicles_in_lane_2: 1
-vehicles_in_lane_3: 0
-vehicles_in_lane_4: 1
-vehicles_in_line: 2
-message: Detected 3 vehicles anywhere in frame; lane 1=0, lane 2=1, lane 3=0, lane 4=1, in line=2, daily_vehicle_count=34, hourly_vehicle_count=8
+vehicles_in_lane_2: 0
+vehicles_in_lane_3: 2
+vehicles_in_lane_4: 4
+vehicles_in_line: 6
+message: Detected 7 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=2, lane 4=4, in line=6, daily_vehicle_count=34, hourly_vehicle_count=8
 detections:
-- car (class_id=2, confidence=0.888) xyxy=[713.5879516601562, 591.88916015625, 951.189453125, 639.8084716796875]
-- car (class_id=2, confidence=0.810) xyxy=[436.51556396484375, 288.9115905761719, 476.1275939941406, 316.8207702636719]
-- truck (class_id=7, confidence=0.416) xyxy=[992.4983520507812, 411.11376953125, 1023.7586669921875, 464.23565673828125]
+- car (class_id=2, confidence=0.916) xyxy=[897.9117431640625, 373.39520263671875, 1023.7234497070312, 448.11358642578125]
+- car (class_id=2, confidence=0.716) xyxy=[632.288818359375, 269.62457275390625, 657.8456420898438, 287.487548828125]
+- truck (class_id=7, confidence=0.690) xyxy=[593.21337890625, 361.7653503417969, 763.9373779296875, 528.6731567382812]
+- car (class_id=2, confidence=0.586) xyxy=[663.3131713867188, 283.6888122558594, 701.1266479492188, 314.9486389160156]
+- truck (class_id=7, confidence=0.572) xyxy=[663.2277221679688, 283.7626953125, 701.4349365234375, 315.48211669921875]
+- car (class_id=2, confidence=0.480) xyxy=[592.458251953125, 361.4921875, 763.987060546875, 528.380859375]
+- car (class_id=2, confidence=0.388) xyxy=[607.646728515625, 262.06964111328125, 622.2720336914062, 276.35723876953125]
 lane_breakdown:
 - vehicles_in_lane_1: 0
-- vehicles_in_lane_2: 1
-- vehicles_in_lane_3: 0
-- vehicles_in_lane_4: 1
-- vehicles_in_line: 2
+- vehicles_in_lane_2: 0
+- vehicles_in_lane_3: 2
+- vehicles_in_lane_4: 4
+- vehicles_in_line: 6
 output_schema: grca_lane_vehicle_feed_v2
