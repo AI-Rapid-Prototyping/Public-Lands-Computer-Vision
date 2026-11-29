@@ -1,23 +1,29 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-11-29T19:27:11.771299+00:00
-total_vehicles_detected: 3
-daily_vehicle_count: 56
-hourly_vehicle_count: 6
+timestamp_utc: 2026-11-29T19:28:13.003108+00:00
+total_vehicles_detected: 9
+daily_vehicle_count: 58
+hourly_vehicle_count: 8
 vehicles_in_lane_1: 0
 vehicles_in_lane_2: 0
-vehicles_in_lane_3: 0
-vehicles_in_lane_4: 3
-vehicles_in_line: 3
-message: Detected 3 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=0, lane 4=3, in line=3, daily_vehicle_count=56, hourly_vehicle_count=6
+vehicles_in_lane_3: 3
+vehicles_in_lane_4: 4
+vehicles_in_line: 7
+message: Detected 9 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=3, lane 4=4, in line=7, daily_vehicle_count=58, hourly_vehicle_count=8
 detections:
-- truck (class_id=7, confidence=0.859) xyxy=[792.2759399414062, 336.31640625, 924.5771484375, 407.864990234375]
-- car (class_id=2, confidence=0.859) xyxy=[752.1221313476562, 317.99053955078125, 812.0064086914062, 365.58917236328125]
-- car (class_id=2, confidence=0.765) xyxy=[975.0554809570312, 383.6293029785156, 1023.7293090820312, 460.3330078125]
+- car (class_id=2, confidence=0.953) xyxy=[653.1468505859375, 472.58319091796875, 936.2293090820312, 639.6204833984375]
+- car (class_id=2, confidence=0.927) xyxy=[614.2128295898438, 378.51776123046875, 763.5628662109375, 522.3342895507812]
+- car (class_id=2, confidence=0.917) xyxy=[865.7998046875, 361.39501953125, 970.2161865234375, 421.65362548828125]
+- car (class_id=2, confidence=0.864) xyxy=[741.3736572265625, 314.13824462890625, 796.8761596679688, 358.1554260253906]
+- car (class_id=2, confidence=0.862) xyxy=[607.8010864257812, 342.6399230957031, 682.25244140625, 399.99847412109375]
+- car (class_id=2, confidence=0.839) xyxy=[986.6574096679688, 386.532470703125, 1023.7492065429688, 460.7569885253906]
+- car (class_id=2, confidence=0.457) xyxy=[855.2880859375, 345.9715270996094, 872.5540771484375, 384.93560791015625]
+- car (class_id=2, confidence=0.406) xyxy=[614.2919921875, 256.6275329589844, 626.2682495117188, 266.2342834472656]
+- car (class_id=2, confidence=0.330) xyxy=[233.83633422851562, 279.4045104980469, 266.42364501953125, 288.9261474609375]
 lane_breakdown:
 - vehicles_in_lane_1: 0
 - vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 0
-- vehicles_in_lane_4: 3
-- vehicles_in_line: 3
+- vehicles_in_lane_3: 3
+- vehicles_in_lane_4: 4
+- vehicles_in_line: 7
 output_schema: grca_lane_vehicle_feed_v2
