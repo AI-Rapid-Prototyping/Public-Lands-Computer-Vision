@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-01T21:00:51.601466+00:00",
+  "timestamp_utc": "2026-12-01T21:10:40.433858+00:00",
   "camera_name": "west_entrance",
   "camera_label": "West Entrance",
   "webcam_page_url": "https://www.nps.gov/media/webcam/view.htm?id=33478DF3-1DD8-B71B-0B8C97DB0A03B0F7",
   "image_url": "https://www.nps.gov/webcams-glac/WestEntrance.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 1,
-  "detected_vehicle_count": 1,
-  "current_queue": 1,
+  "vehicle_count": 2,
+  "detected_vehicle_count": 2,
+  "current_queue": 2,
   "current_queue_by_lane": {
-    "left_lane": 1,
+    "left_lane": 2,
     "right_lane": 0
   },
   "peak_queue_today": 2,
@@ -20,15 +20,26 @@
     {
       "class_id": 7,
       "class_name": "truck",
-      "confidence": 0.798084557056427,
+      "confidence": 0.8032060861587524,
       "xyxy": [
-        0.28025150299072266,
-        690.8683471679688,
-        68.84769439697266,
-        855.2484130859375
+        0.28623104095458984,
+        690.65673828125,
+        68.96407318115234,
+        855.60791015625
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.7149465084075928,
+      "xyxy": [
+        0.5120277404785156,
+        592.9631958007812,
+        126.81748962402344,
+        683.1446533203125
       ]
     }
   ],
-  "message": "Current queue 1, peak today 2",
+  "message": "Current queue 2, peak today 2",
   "error": null
 }
