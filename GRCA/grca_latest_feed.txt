@@ -1,24 +1,25 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-03T21:34:13.073211+00:00
-total_vehicles_detected: 4
+timestamp_utc: 2026-12-03T21:35:12.473613+00:00
+total_vehicles_detected: 5
 daily_vehicle_count: 63
 hourly_vehicle_count: 6
 vehicles_in_lane_1: 0
 vehicles_in_lane_2: 0
 vehicles_in_lane_3: 1
-vehicles_in_lane_4: 2
-vehicles_in_line: 3
-message: Detected 4 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=1, lane 4=2, in line=3, daily_vehicle_count=63, hourly_vehicle_count=6
+vehicles_in_lane_4: 1
+vehicles_in_line: 2
+message: Detected 5 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=1, lane 4=1, in line=2, daily_vehicle_count=63, hourly_vehicle_count=6
 detections:
-- car (class_id=2, confidence=0.918) xyxy=[638.9524536132812, 367.1482238769531, 770.2733154296875, 498.03729248046875]
-- car (class_id=2, confidence=0.822) xyxy=[913.0431518554688, 369.5852355957031, 1023.9134521484375, 454.95556640625]
-- car (class_id=2, confidence=0.796) xyxy=[845.6795654296875, 349.46917724609375, 913.41845703125, 405.3248291015625]
-- car (class_id=2, confidence=0.756) xyxy=[506.60430908203125, 263.83349609375, 525.4967041015625, 276.6947326660156]
+- car (class_id=2, confidence=0.748) xyxy=[507.0067443847656, 263.8088684082031, 525.5762939453125, 276.4417724609375]
+- car (class_id=2, confidence=0.561) xyxy=[843.8499755859375, 337.82757568359375, 956.9420166015625, 416.3997497558594]
+- car (class_id=2, confidence=0.441) xyxy=[560.1293334960938, 263.710693359375, 579.9004516601562, 282.41400146484375]
+- car (class_id=2, confidence=0.417) xyxy=[656.560791015625, 265.58526611328125, 676.7254638671875, 276.4115295410156]
+- car (class_id=2, confidence=0.392) xyxy=[780.4537963867188, 584.1183471679688, 1023.3594970703125, 639.6994018554688]
 lane_breakdown:
 - vehicles_in_lane_1: 0
 - vehicles_in_lane_2: 0
 - vehicles_in_lane_3: 1
-- vehicles_in_lane_4: 2
-- vehicles_in_line: 3
+- vehicles_in_lane_4: 1
+- vehicles_in_line: 2
 output_schema: grca_lane_vehicle_feed_v2
