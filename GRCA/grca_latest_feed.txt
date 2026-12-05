@@ -1,24 +1,21 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-05T21:28:11.787806+00:00
-total_vehicles_detected: 4
+timestamp_utc: 2026-12-05T21:29:12.000209+00:00
+total_vehicles_detected: 1
 daily_vehicle_count: 66
 hourly_vehicle_count: 1
-vehicles_in_lane_1: 0
+vehicles_in_lane_1: 1
 vehicles_in_lane_2: 0
-vehicles_in_lane_3: 3
-vehicles_in_lane_4: 1
-vehicles_in_line: 4
-message: Detected 4 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=3, lane 4=1, in line=4, daily_vehicle_count=66, hourly_vehicle_count=1
+vehicles_in_lane_3: 0
+vehicles_in_lane_4: 0
+vehicles_in_line: 1
+message: Detected 1 vehicles anywhere in frame; lane 1=1, lane 2=0, lane 3=0, lane 4=0, in line=1, daily_vehicle_count=66, hourly_vehicle_count=1
 detections:
-- car (class_id=2, confidence=0.937) xyxy=[669.3997802734375, 450.1918029785156, 943.8460693359375, 639.6642456054688]
-- car (class_id=2, confidence=0.878) xyxy=[887.9774169921875, 357.786865234375, 1007.75439453125, 437.0254821777344]
-- truck (class_id=7, confidence=0.719) xyxy=[598.7230224609375, 341.28961181640625, 734.1183471679688, 481.89727783203125]
-- car (class_id=2, confidence=0.637) xyxy=[578.87109375, 325.3262634277344, 642.9441528320312, 393.70733642578125]
+- truck (class_id=7, confidence=0.909) xyxy=[31.912694931030273, 309.2043151855469, 155.53228759765625, 389.60552978515625]
 lane_breakdown:
-- vehicles_in_lane_1: 0
+- vehicles_in_lane_1: 1
 - vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 3
-- vehicles_in_lane_4: 1
-- vehicles_in_line: 4
+- vehicles_in_lane_3: 0
+- vehicles_in_lane_4: 0
+- vehicles_in_line: 1
 output_schema: grca_lane_vehicle_feed_v2
