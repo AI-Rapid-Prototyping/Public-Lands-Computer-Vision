@@ -1,53 +1,64 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-07T21:01:15.341547+00:00",
+  "timestamp_utc": "2026-12-07T21:10:53.291322+00:00",
   "camera_name": "apgar_village",
   "camera_label": "Apgar Village",
   "webcam_page_url": "https://www.nps.gov/media/webcam/view.htm?id=81B4692D-1DD8-B71B-0B9AE4B7C186B022",
   "image_url": "https://www.nps.gov/webcams-glac/ApgarVillage.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 3,
-  "detected_vehicle_count": 3,
-  "current_queue": 3,
+  "vehicle_count": 4,
+  "detected_vehicle_count": 4,
+  "current_queue": 4,
   "current_queue_by_lane": null,
   "peak_queue_today": 4,
   "parking_spots_total": null,
   "parking_spots_available": null,
   "detections": [
     {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6803109645843506,
+      "xyxy": [
+        951.6910400390625,
+        578.9832153320312,
+        977.5517578125,
+        608.7169799804688
+      ]
+    },
+    {
       "class_id": 7,
       "class_name": "truck",
-      "confidence": 0.6695714592933655,
+      "confidence": 0.5737789273262024,
       "xyxy": [
-        1799.931884765625,
-        656.121337890625,
-        1919.48876953125,
-        764.3295288085938
+        1799.9110107421875,
+        656.2743530273438,
+        1919.463134765625,
+        764.458984375
       ]
     },
     {
       "class_id": 2,
       "class_name": "car",
-      "confidence": 0.6621260046958923,
+      "confidence": 0.5663326978683472,
       "xyxy": [
-        951.6655883789062,
-        578.7982177734375,
-        976.7594604492188,
-        608.7454833984375
+        981.7242431640625,
+        573.8491821289062,
+        1035.0670166015625,
+        616.6876220703125
       ]
     },
     {
       "class_id": 2,
       "class_name": "car",
-      "confidence": 0.5976998209953308,
+      "confidence": 0.5409277081489563,
       "xyxy": [
-        966.7181396484375,
-        573.1964111328125,
-        1035.085693359375,
-        616.7050170898438
+        1799.83056640625,
+        656.1409301757812,
+        1919.5723876953125,
+        764.8478393554688
       ]
     }
   ],
-  "message": "Current queue 3, peak today 4",
+  "message": "Current queue 4, peak today 4",
   "error": null
 }
