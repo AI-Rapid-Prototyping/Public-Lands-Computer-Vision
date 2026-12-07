@@ -1,64 +1,53 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-07T21:10:53.291322+00:00",
+  "timestamp_utc": "2026-12-07T21:20:52.723356+00:00",
   "camera_name": "apgar_village",
   "camera_label": "Apgar Village",
   "webcam_page_url": "https://www.nps.gov/media/webcam/view.htm?id=81B4692D-1DD8-B71B-0B9AE4B7C186B022",
   "image_url": "https://www.nps.gov/webcams-glac/ApgarVillage.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 4,
-  "detected_vehicle_count": 4,
-  "current_queue": 4,
+  "vehicle_count": 3,
+  "detected_vehicle_count": 3,
+  "current_queue": 3,
   "current_queue_by_lane": null,
   "peak_queue_today": 4,
   "parking_spots_total": null,
   "parking_spots_available": null,
   "detections": [
     {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.8238417506217957,
+      "xyxy": [
+        1468.4974365234375,
+        611.4143676757812,
+        1674.504638671875,
+        721.0420532226562
+      ]
+    },
+    {
       "class_id": 2,
       "class_name": "car",
-      "confidence": 0.6803109645843506,
+      "confidence": 0.6040365099906921,
       "xyxy": [
-        951.6910400390625,
-        578.9832153320312,
-        977.5517578125,
-        608.7169799804688
+        1800.056396484375,
+        655.3726196289062,
+        1919.59130859375,
+        764.7759399414062
       ]
     },
     {
       "class_id": 7,
       "class_name": "truck",
-      "confidence": 0.5737789273262024,
+      "confidence": 0.5141242146492004,
       "xyxy": [
-        1799.9110107421875,
-        656.2743530273438,
-        1919.463134765625,
-        764.458984375
-      ]
-    },
-    {
-      "class_id": 2,
-      "class_name": "car",
-      "confidence": 0.5663326978683472,
-      "xyxy": [
-        981.7242431640625,
-        573.8491821289062,
-        1035.0670166015625,
-        616.6876220703125
-      ]
-    },
-    {
-      "class_id": 2,
-      "class_name": "car",
-      "confidence": 0.5409277081489563,
-      "xyxy": [
-        1799.83056640625,
-        656.1409301757812,
-        1919.5723876953125,
-        764.8478393554688
+        1800.14208984375,
+        655.4309692382812,
+        1919.495361328125,
+        764.4664916992188
       ]
     }
   ],
-  "message": "Current queue 4, peak today 4",
+  "message": "Current queue 3, peak today 4",
   "error": null
 }
