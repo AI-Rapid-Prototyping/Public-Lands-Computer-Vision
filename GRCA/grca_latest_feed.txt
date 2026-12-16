@@ -1,25 +1,23 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-16T22:49:12.045082+00:00
-total_vehicles_detected: 5
-daily_vehicle_count: 78
-hourly_vehicle_count: 8
+timestamp_utc: 2026-12-16T22:50:14.019805+00:00
+total_vehicles_detected: 3
+daily_vehicle_count: 79
+hourly_vehicle_count: 9
 vehicles_in_lane_1: 0
-vehicles_in_lane_2: 0
-vehicles_in_lane_3: 4
-vehicles_in_lane_4: 1
-vehicles_in_line: 5
-message: Detected 5 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=4, lane 4=1, in line=5, daily_vehicle_count=78, hourly_vehicle_count=8
+vehicles_in_lane_2: 1
+vehicles_in_lane_3: 2
+vehicles_in_lane_4: 0
+vehicles_in_line: 3
+message: Detected 3 vehicles anywhere in frame; lane 1=0, lane 2=1, lane 3=2, lane 4=0, in line=3, daily_vehicle_count=79, hourly_vehicle_count=9
 detections:
-- car (class_id=2, confidence=0.930) xyxy=[611.19580078125, 429.06756591796875, 823.2938232421875, 629.84375]
-- car (class_id=2, confidence=0.908) xyxy=[884.6091918945312, 365.287353515625, 993.4728393554688, 427.1629333496094]
-- car (class_id=2, confidence=0.887) xyxy=[607.3015747070312, 365.67218017578125, 712.9552612304688, 462.72039794921875]
-- car (class_id=2, confidence=0.798) xyxy=[605.9288940429688, 308.294677734375, 678.35302734375, 353.25531005859375]
-- car (class_id=2, confidence=0.796) xyxy=[601.5631103515625, 338.66925048828125, 669.6704711914062, 393.00811767578125]
+- car (class_id=2, confidence=0.921) xyxy=[618.7904052734375, 401.57373046875, 810.3388671875, 584.5154418945312]
+- car (class_id=2, confidence=0.652) xyxy=[558.7521362304688, 264.9687805175781, 577.74462890625, 284.62261962890625]
+- truck (class_id=7, confidence=0.461) xyxy=[110.919921875, 301.71954345703125, 304.81768798828125, 479.82232666015625]
 lane_breakdown:
 - vehicles_in_lane_1: 0
-- vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 4
-- vehicles_in_lane_4: 1
-- vehicles_in_line: 5
+- vehicles_in_lane_2: 1
+- vehicles_in_lane_3: 2
+- vehicles_in_lane_4: 0
+- vehicles_in_line: 3
 output_schema: grca_lane_vehicle_feed_v2
