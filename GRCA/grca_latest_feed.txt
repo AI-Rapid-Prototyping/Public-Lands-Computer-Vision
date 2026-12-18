@@ -1,22 +1,26 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-18T16:10:15.639206+00:00
-total_vehicles_detected: 2
-daily_vehicle_count: 12
-hourly_vehicle_count: 2
-vehicles_in_lane_1: 0
+timestamp_utc: 2026-12-18T16:11:12.571851+00:00
+total_vehicles_detected: 6
+daily_vehicle_count: 15
+hourly_vehicle_count: 5
+vehicles_in_lane_1: 2
 vehicles_in_lane_2: 0
-vehicles_in_lane_3: 1
-vehicles_in_lane_4: 0
-vehicles_in_line: 1
-message: Detected 2 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=1, lane 4=0, in line=1, daily_vehicle_count=12, hourly_vehicle_count=2
+vehicles_in_lane_3: 2
+vehicles_in_lane_4: 1
+vehicles_in_line: 5
+message: Detected 6 vehicles anywhere in frame; lane 1=2, lane 2=0, lane 3=2, lane 4=1, in line=5, daily_vehicle_count=15, hourly_vehicle_count=5
 detections:
-- truck (class_id=7, confidence=0.828) xyxy=[478.958984375, 240.4357452392578, 546.7646484375, 279.5843811035156]
-- bus (class_id=5, confidence=0.392) xyxy=[568.9188232421875, 241.2971649169922, 595.4510498046875, 271.14715576171875]
+- car (class_id=2, confidence=0.963) xyxy=[641.3776245117188, 429.8956604003906, 869.7730712890625, 639.6244506835938]
+- car (class_id=2, confidence=0.910) xyxy=[606.7039794921875, 346.05706787109375, 692.42919921875, 425.217041015625]
+- car (class_id=2, confidence=0.857) xyxy=[949.5720825195312, 373.45465087890625, 1023.7388916015625, 462.4835510253906]
+- truck (class_id=7, confidence=0.700) xyxy=[446.01318359375, 255.6385040283203, 483.32489013671875, 289.6412353515625]
+- truck (class_id=7, confidence=0.595) xyxy=[507.5791015625, 249.43441772460938, 536.56591796875, 277.80426025390625]
+- bus (class_id=5, confidence=0.395) xyxy=[446.35809326171875, 255.6496124267578, 483.4961853027344, 289.64093017578125]
 lane_breakdown:
-- vehicles_in_lane_1: 0
+- vehicles_in_lane_1: 2
 - vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 1
-- vehicles_in_lane_4: 0
-- vehicles_in_line: 1
+- vehicles_in_lane_3: 2
+- vehicles_in_lane_4: 1
+- vehicles_in_line: 5
 output_schema: grca_lane_vehicle_feed_v2
