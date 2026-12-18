@@ -1,27 +1,33 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-18T18:10:14.728230+00:00
-total_vehicles_detected: 7
+timestamp_utc: 2026-12-18T18:11:12.079933+00:00
+total_vehicles_detected: 13
 daily_vehicle_count: 35
 hourly_vehicle_count: 1
 vehicles_in_lane_1: 0
 vehicles_in_lane_2: 0
-vehicles_in_lane_3: 6
-vehicles_in_lane_4: 1
-vehicles_in_line: 7
-message: Detected 7 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=6, lane 4=1, in line=7, daily_vehicle_count=35, hourly_vehicle_count=1
+vehicles_in_lane_3: 7
+vehicles_in_lane_4: 6
+vehicles_in_line: 13
+message: Detected 13 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=7, lane 4=6, in line=13, daily_vehicle_count=35, hourly_vehicle_count=1
 detections:
-- bus (class_id=5, confidence=0.949) xyxy=[614.9060668945312, 288.98175048828125, 1022.0613403320312, 638.5769653320312]
-- car (class_id=2, confidence=0.781) xyxy=[594.5485229492188, 310.79498291015625, 632.4466552734375, 346.12359619140625]
-- car (class_id=2, confidence=0.664) xyxy=[590.5226440429688, 291.50225830078125, 632.9172973632812, 318.93878173828125]
-- car (class_id=2, confidence=0.637) xyxy=[641.2020263671875, 282.22247314453125, 672.3316040039062, 295.5599365234375]
-- car (class_id=2, confidence=0.589) xyxy=[609.2283935546875, 329.91259765625, 631.3438720703125, 398.3875427246094]
-- car (class_id=2, confidence=0.500) xyxy=[583.4114379882812, 263.307861328125, 599.9920654296875, 277.6068420410156]
-- car (class_id=2, confidence=0.470) xyxy=[584.3933715820312, 278.50299072265625, 614.181640625, 307.08831787109375]
+- truck (class_id=7, confidence=0.867) xyxy=[646.7056884765625, 384.90655517578125, 791.7568359375, 552.2197265625]
+- car (class_id=2, confidence=0.823) xyxy=[617.3997802734375, 365.71893310546875, 704.4246215820312, 445.40057373046875]
+- car (class_id=2, confidence=0.672) xyxy=[847.3478393554688, 346.2368469238281, 906.9021606445312, 398.04254150390625]
+- car (class_id=2, confidence=0.646) xyxy=[585.8177490234375, 290.4876403808594, 623.7099609375, 328.0272521972656]
+- car (class_id=2, confidence=0.632) xyxy=[600.9385986328125, 321.2568359375, 678.0740966796875, 392.7218322753906]
+- truck (class_id=7, confidence=0.621) xyxy=[671.6824340820312, 287.47576904296875, 721.0247192382812, 329.77490234375]
+- car (class_id=2, confidence=0.597) xyxy=[644.3583984375, 287.40069580078125, 672.8804931640625, 309.45928955078125]
+- car (class_id=2, confidence=0.575) xyxy=[575.25927734375, 281.93170166015625, 603.1405029296875, 306.1739807128906]
+- car (class_id=2, confidence=0.560) xyxy=[695.3201293945312, 525.5106201171875, 948.8953247070312, 639.7374267578125]
+- car (class_id=2, confidence=0.532) xyxy=[598.7991943359375, 309.51885986328125, 647.44970703125, 360.32611083984375]
+- car (class_id=2, confidence=0.461) xyxy=[759.6195068359375, 317.38958740234375, 824.7420043945312, 367.18133544921875]
+- car (class_id=2, confidence=0.432) xyxy=[719.1626586914062, 307.29510498046875, 765.568603515625, 345.2740173339844]
+- truck (class_id=7, confidence=0.366) xyxy=[791.24658203125, 335.892333984375, 906.3801879882812, 397.49017333984375]
 lane_breakdown:
 - vehicles_in_lane_1: 0
 - vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 6
-- vehicles_in_lane_4: 1
-- vehicles_in_line: 7
+- vehicles_in_lane_3: 7
+- vehicles_in_lane_4: 6
+- vehicles_in_line: 13
 output_schema: grca_lane_vehicle_feed_v2
