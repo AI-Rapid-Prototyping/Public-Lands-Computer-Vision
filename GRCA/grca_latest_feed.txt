@@ -1,20 +1,22 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-20T14:22:12.599110+00:00
-total_vehicles_detected: 0
-daily_vehicle_count: 4
-hourly_vehicle_count: 1
+timestamp_utc: 2026-12-20T14:23:11.157066+00:00
+total_vehicles_detected: 2
+daily_vehicle_count: 5
+hourly_vehicle_count: 2
 vehicles_in_lane_1: 0
 vehicles_in_lane_2: 0
-vehicles_in_lane_3: 0
+vehicles_in_lane_3: 1
 vehicles_in_lane_4: 0
-vehicles_in_line: 0
-message: Detected 0 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=0, lane 4=0, in line=0, daily_vehicle_count=4, hourly_vehicle_count=1
-detections: none
+vehicles_in_line: 1
+message: Detected 2 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=1, lane 4=0, in line=1, daily_vehicle_count=5, hourly_vehicle_count=2
+detections:
+- car (class_id=2, confidence=0.649) xyxy=[558.5079345703125, 269.26995849609375, 582.8910522460938, 285.8444519042969]
+- car (class_id=2, confidence=0.591) xyxy=[599.4962158203125, 263.4761657714844, 620.9065551757812, 279.6611328125]
 lane_breakdown:
 - vehicles_in_lane_1: 0
 - vehicles_in_lane_2: 0
-- vehicles_in_lane_3: 0
+- vehicles_in_lane_3: 1
 - vehicles_in_lane_4: 0
-- vehicles_in_line: 0
+- vehicles_in_line: 1
 output_schema: grca_lane_vehicle_feed_v2
