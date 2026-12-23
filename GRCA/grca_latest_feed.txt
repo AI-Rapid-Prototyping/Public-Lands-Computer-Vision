@@ -1,25 +1,24 @@
 Grand Canyon South Entrance webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-23T22:11:11.713878+00:00
-total_vehicles_detected: 5
+timestamp_utc: 2026-12-23T22:12:12.991182+00:00
+total_vehicles_detected: 4
 daily_vehicle_count: 103
 hourly_vehicle_count: 2
 vehicles_in_lane_1: 0
-vehicles_in_lane_2: 1
+vehicles_in_lane_2: 0
 vehicles_in_lane_3: 3
 vehicles_in_lane_4: 1
-vehicles_in_line: 5
-message: Detected 5 vehicles anywhere in frame; lane 1=0, lane 2=1, lane 3=3, lane 4=1, in line=5, daily_vehicle_count=103, hourly_vehicle_count=2
+vehicles_in_line: 4
+message: Detected 4 vehicles anywhere in frame; lane 1=0, lane 2=0, lane 3=3, lane 4=1, in line=4, daily_vehicle_count=103, hourly_vehicle_count=2
 detections:
-- truck (class_id=7, confidence=0.866) xyxy=[0.43914794921875, 324.8561706542969, 170.37289428710938, 610.8665161132812]
-- car (class_id=2, confidence=0.553) xyxy=[991.1480712890625, 393.6990661621094, 1023.7607421875, 458.471435546875]
-- truck (class_id=7, confidence=0.476) xyxy=[679.6514892578125, 532.9285888671875, 1022.9299926757812, 639.5718994140625]
-- car (class_id=2, confidence=0.440) xyxy=[680.4723510742188, 532.5740966796875, 1022.43212890625, 639.5223388671875]
-- car (class_id=2, confidence=0.420) xyxy=[575.3469848632812, 256.8136291503906, 589.3995361328125, 271.78131103515625]
+- car (class_id=2, confidence=0.861) xyxy=[673.484375, 429.19873046875, 1022.7236328125, 639.2189331054688]
+- car (class_id=2, confidence=0.827) xyxy=[949.7398681640625, 381.8150939941406, 1023.7926025390625, 457.3111877441406]
+- car (class_id=2, confidence=0.780) xyxy=[611.5949096679688, 368.940673828125, 732.705078125, 538.5482177734375]
+- truck (class_id=7, confidence=0.459) xyxy=[674.0173950195312, 429.8124084472656, 1023.3314208984375, 639.0487060546875]
 lane_breakdown:
 - vehicles_in_lane_1: 0
-- vehicles_in_lane_2: 1
+- vehicles_in_lane_2: 0
 - vehicles_in_lane_3: 3
 - vehicles_in_lane_4: 1
-- vehicles_in_line: 5
+- vehicles_in_line: 4
 output_schema: grca_lane_vehicle_feed_v2
