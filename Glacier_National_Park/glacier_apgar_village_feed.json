@@ -1,19 +1,42 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-24T20:40:49.592805+00:00",
+  "timestamp_utc": "2026-12-24T20:50:46.804499+00:00",
   "camera_name": "apgar_village",
   "camera_label": "Apgar Village",
   "webcam_page_url": "https://www.nps.gov/media/webcam/view.htm?id=81B4692D-1DD8-B71B-0B9AE4B7C186B022",
   "image_url": "https://www.nps.gov/webcams-glac/ApgarVillage.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 0,
-  "detected_vehicle_count": 0,
-  "current_queue": 0,
+  "vehicle_count": 2,
+  "detected_vehicle_count": 2,
+  "current_queue": 2,
   "current_queue_by_lane": null,
   "peak_queue_today": 3,
   "parking_spots_total": null,
   "parking_spots_available": null,
-  "detections": [],
-  "message": "Current queue 0, peak today 3",
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.8028944134712219,
+      "xyxy": [
+        1493.6932373046875,
+        614.2743530273438,
+        1711.518798828125,
+        733.9257202148438
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.5433843731880188,
+      "xyxy": [
+        1855.0411376953125,
+        666.4632568359375,
+        1919.5345458984375,
+        779.3889770507812
+      ]
+    }
+  ],
+  "message": "Current queue 2, peak today 3",
   "error": null
 }
